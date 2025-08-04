@@ -1,2 +1,2 @@
-# PRODIGY_FSWD_05
+# PRODIGY_FSWD_5
 Social Media Platform
